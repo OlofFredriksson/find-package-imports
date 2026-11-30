@@ -55,10 +55,10 @@
   },
   "devDependencies": {
     "@forsakringskassan/commitlint-config": "4.2.8",
-    "@forsakringskassan/eslint-config": "15.14.0",
+    "@forsakringskassan/eslint-config": "15.14.1",
     "@forsakringskassan/eslint-config-cli": "15.14.0",
     "@forsakringskassan/eslint-config-typescript": "15.14.0",
-    "@forsakringskassan/eslint-config-vitest": "15.14.0",
+    "@forsakringskassan/eslint-config-vitest": "15.14.1",
     "@forsakringskassan/prettier-config": "3.7.15",
     "@tsconfig/node24": "24.0.6",
     "@tsconfig/recommended": "1.0.14",
