@@ -59,4 +59,4 @@ jobs:
                   node-version: "24.x"
             - run: npm install
             - name: npm-pkg-lint
-              uses: ext/npm-pkg-lint@0bbd25ee9618dd8671e027f441f67b925f197f11 # v5.6.13
+              uses: ext/npm-pkg-lint@187388bccda9eb8e38b421cfa29a0bc9033e2643 # v5.6.15
