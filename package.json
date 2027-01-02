@@ -58,7 +58,7 @@
     "@forsakringskassan/eslint-config": "15.15.12",
     "@forsakringskassan/eslint-config-cli": "15.15.8",
     "@forsakringskassan/eslint-config-typescript": "15.15.0",
-    "@forsakringskassan/eslint-config-vitest": "15.15.10",
+    "@forsakringskassan/eslint-config-vitest": "15.15.13",
     "@forsakringskassan/prettier-config": "3.7.20",
     "@tsconfig/node24": "24.0.6",
     "@tsconfig/recommended": "1.0.14",
